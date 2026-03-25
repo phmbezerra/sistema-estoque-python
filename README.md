@@ -58,7 +58,7 @@ Durante o desenvolvimento deste projeto, foram praticados conceitos como:
 - exportação de dados
 
 ## Autor
-Paulo Henrique de Melo Bezerra
+**Paulo Henrique de Melo Bezerra**
 
 Estudante de Ciência da Computação - CEUB
 
