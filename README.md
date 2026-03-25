@@ -34,7 +34,9 @@ python sistema_estoque.py
 
 ## Estrutura do projeto
 sistema_estoque.py
+
 estoque.db
+
 README.md
 
 ## Sobre o banco de dados
@@ -57,7 +59,9 @@ Durante o desenvolvimento deste projeto, foram praticados conceitos como:
 
 ## Autor
 Paulo Henrique de Melo Bezerra
+
 Estudante de Ciência da Computação - CEUB
+
 Brasília - DF
 
 ## Contato
